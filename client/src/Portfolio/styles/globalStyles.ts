@@ -39,6 +39,7 @@ export const GlobalStyles = css`
     line-height: 1.15;
     -webkit-text-size-adjust: 100%;
     -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    scroll-behavior: smooth;
   }
   article,
   aside,
@@ -54,6 +55,7 @@ export const GlobalStyles = css`
   }
   body {
     margin: 0;
+    min-width: 320px;
     font-size: 1rem;
     font-weight: 400;
     line-height: 1.5;
@@ -92,8 +94,8 @@ export const GlobalStyles = css`
     caption-side: bottom;
   }
   #root {
-    height: 100vh;
-    width: 100vw;
+    min-height: 100vh;
+    width: 100%;
     overflow-x: hidden;
     &::-webkit-scrollbar {
       width: 4px;

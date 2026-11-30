@@ -10,7 +10,10 @@ import Page from './Page'
 import { PageDesigns } from './Components/PageDesigns'
 
 const PortfolioPage = (): JSX.Element => {
-  usePageConfig({ title: 'Lokesh G | Full Stack Developer', logo: '/portfolio-logo.png' })
+  usePageConfig({
+    title: 'Lokesh G | Software Engineer & Full-stack Developer',
+    logo: '/portfolio-logo.png',
+  })
 
   return (
     <>

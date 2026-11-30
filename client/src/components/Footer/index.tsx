@@ -12,7 +12,7 @@ export default function Footer(): JSX.Element {
           <Logo />
         </div>
         <div>
-          <p>&copy; Copyright 2022. All right reserved</p>
+          <p>&copy; {new Date().getFullYear()} Lokesh G. All rights reserved.</p>
         </div>
         <div>
           <a href="https://github.com/lokeshg-fsd" rel="noreferrer" target="_blank">

@@ -10,22 +10,30 @@ export default function HeaderSection(): JSX.Element {
         <div className="hero-wrapper">
           <div className="hero-text-wrapper">
             <p className="hi">
-              Hi <img src="/assets/waving.png" style={{ width: '1.5rem', height: '1.5rem' }} />
-              There {`I'm`}
+              <span>Hi, I’m</span>
+              <img
+                alt=""
+                aria-hidden="true"
+                src="/assets/waving.png"
+                style={{ width: '1.5rem', height: '1.5rem' }}
+              />
             </p>
             <h1>Lokesh G</h1>
             <h3>
-              Full Stack Developer
-              <img src="/assets/working-96.png" style={{ width: '3rem', height: '3rem' }} />
+              Software Engineer <span className="role-divider">·</span> Full-stack Developer
             </h3>
             <p className="info">
-              I have Expertise in developing the Web based application. And I have Experiences in
-              ReactJS, Ruby On Rails Framework and NodeJS apps with ExpressJS, MongoDB. with Other
-              Tech Skills..
+              I build thoughtful web products from interface to API—turning complex workflows into
+              reliable, useful experiences with React, Node.js, and Ruby on Rails.
             </p>
-            <a href="#contact">
-              <span>Hire Me</span>
-            </a>
+            <div className="hero-actions">
+              <a className="primary-action" href="#portfolio">
+                <span>Explore my work</span>
+              </a>
+              <a className="secondary-action" href="#contact">
+                <span>Let’s connect</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>

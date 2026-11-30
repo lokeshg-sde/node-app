@@ -26,9 +26,9 @@ export default (): JSX.Element => (
             ({ href, label, hidden }) =>
               !hidden && <MenuItem href={href} key={href} label={label} />
           )}
-          <HeaderMenu />
         </ul>
       </div>
+      <HeaderMenu />
     </div>
   </NavBarStyled>
 )

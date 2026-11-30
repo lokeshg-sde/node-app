@@ -67,13 +67,21 @@ export default function HeaderMenu(): JSX.Element {
   }
 
   return (
-    <div>
-      <StyledButton id="long-button" onClick={handleClick} size="large">
+    <div className="mobile-menu">
+      <StyledButton
+        aria-controls={open ? 'basic-menu' : undefined}
+        aria-expanded={open ? 'true' : undefined}
+        aria-haspopup="true"
+        aria-label="Open navigation menu"
+        id="long-button"
+        onClick={handleClick}
+        size="large"
+      >
         <MenuIcon />
       </StyledButton>
       <StyledMenu
         MenuListProps={{
-          'aria-labelledby': 'basic-button',
+          'aria-labelledby': 'long-button',
         }}
         anchorEl={anchorEl}
         id="basic-menu"

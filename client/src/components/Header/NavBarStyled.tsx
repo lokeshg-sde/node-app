@@ -3,10 +3,11 @@ import styled from '@emotion/styled'
 export default styled.nav`
   position: fixed;
   top: 0;
-  z-index: 1;
+  z-index: 10;
   width: 100%;
-  background-color: #25262aba;
-  transition: position 2.6s;
+  background-color: rgba(28, 31, 35, 0.94);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(12px);
   .navbar {
     padding: 0.5rem 1rem;
   }
@@ -60,7 +61,6 @@ export default styled.nav`
     padding-bottom: 0.5rem;
   }
   .navbar-collapse {
-    margin-left: 30vw;
     flex-basis: 100%;
     flex-grow: 1;
     align-items: center;
@@ -117,36 +117,56 @@ export default styled.nav`
   #navbarSupportedContent {
     display: flex;
     flex-direction: row;
-    width: 80%;
-    margin-left: 10%;
+    width: auto;
+    margin-left: auto;
   }
 
   ul {
     display: flex;
     flex-direction: row;
-    justify-content: space-evenly;
+    align-items: center;
+    justify-content: flex-end;
     margin-left: auto;
-    margin-right: 0px;
-    gap: 10px;
+    margin-right: 0;
+    padding: 0;
+    gap: 0.4rem;
+    list-style: none;
   }
   & a {
     text-decoration: none;
-    color: #303030;
+    color: rgba(255, 255, 255, 0.82);
     font-weight: 700;
   }
   & li {
-    width: 6.7rem;
-    height: 2.8rem;
-    background: #0fb;
-    box-shadow: 0 1.6rem 1.6rem rgba(51, 51, 51, 0.25);
-    border-radius: 3rem;
-    cursor: pointer;
+    width: auto;
+    height: auto;
     display: flex;
     justify-content: center;
     align-items: center;
-    color: #303030;
+  }
+  & li a {
+    padding: 0.6rem 0.75rem;
+    border-radius: 2rem;
+    transition: background-color 150ms ease, color 150ms ease;
+  }
+  & li a:hover {
+    color: #0fb;
+    background-color: rgba(0, 255, 187, 0.08);
+  }
+  .mobile-menu {
+    display: none;
   }
   @media (max-width: 880px) {
+    #navbarSupportedContent {
+      display: none;
+    }
+    .mobile-menu {
+      display: block;
+    }
+    & .nav-container {
+      padding-right: 1rem !important;
+      padding-left: 1rem !important;
+    }
     & ul li {
       display: none;
     }

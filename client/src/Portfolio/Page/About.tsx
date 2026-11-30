@@ -1,27 +1,26 @@
 import React from 'react'
 
-import downLoadCV from '../../utils/downloadCV'
 import AboutContainer from '../Components/AboutContainer'
 
 export default (): JSX.Element => (
   <AboutContainer>
     <p>
-      I’m <code>Lokesh G</code>, a professional and talented Product/Web Application Developer with
-      front end and backend development skills. I am passionate about leveraging my diverse
-      backgrounds to decipher challenging problems and create delightful experiences. I honed my
-      skills at Web Application Development, Technical Writing, Product Development.
+      I’m <code>Lokesh G</code>, a software engineer who enjoys building web products that make
+      everyday work simpler. I work across the stack—from shaping a clear, accessible interface to
+      designing the APIs and data flows behind it.
     </p>
     <p>
-      I develop websites with HTML, CSS and JavaScript. I have top skills in using Backend End
-      development softwares/frameworks like NodeJS (ExpressJS), Ruby On Rails and MySQL, MongoDB;
-      Front End JavaScript Libraries like ReactJS, Material UI, Styled Components and HeighCharts.
+      My experience includes React and TypeScript interfaces, Node.js and Express APIs, and Ruby on
+      Rails applications backed by MongoDB or MySQL. I’ve also worked with Material UI, Styled
+      Components, and Highcharts to build useful, data-rich product experiences.
     </p>
     <p>
-      Being a diligent, hardworking and result oriented, I always work towards achieving best result
-      on each project I lay my hands on.
+      I’m motivated by thoughtful product engineering: understanding the people and problems behind
+      a feature, delivering dependable solutions with a team, and continuing to grow toward greater
+      ownership of architecture and product outcomes.
     </p>
-    <button onClick={downLoadCV} type="button">
-      Download CV
-    </button>
+    <a download="Lokesh-G.pdf" href="/assets/LOKESH-G.pdf">
+      Download resume
+    </a>
   </AboutContainer>
 )

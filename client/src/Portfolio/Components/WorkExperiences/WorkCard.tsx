@@ -33,7 +33,7 @@ const WorkCard = ({
   <Card backgroundColor={backgroundColor} textColor={textColor}>
     <CardHeader
       avatar={
-        <Avatar aria-label={logo} src={logo}>
+        <Avatar aria-label={logo} src={logo === 'S' ? undefined : `/${logo}`}>
           {logo}
         </Avatar>
       }

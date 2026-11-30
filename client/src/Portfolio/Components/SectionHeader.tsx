@@ -26,8 +26,8 @@ export const Title = styled.h3`
   transform: translateZ(0px);
   transition-delay: 0.1s;
   @media (max-width: 500px) {
-    font-size: 1.4rem;
-    line-height: 1.9rem;
+    font-size: 1.8rem;
+    line-height: 2.3rem;
   }
 `
 const Header = styled.div`
@@ -48,8 +48,8 @@ const Span = styled.span`
   font-family: SF Pro Display, sans-serif;
   font-style: normal;
   font-weight: 400;
-  font-size: 1.6rem;
-  line-height: 1.9rem;
+  font-size: 1rem;
+  line-height: 1.5rem;
   color: #0fb;
   margin-right: 7px;
 `

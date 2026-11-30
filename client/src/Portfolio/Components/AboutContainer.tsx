@@ -8,6 +8,9 @@ const AboutContainer = styled.div`
   margin-right: auto;
   margin-left: auto;
   margin-bottom: 5rem;
+  & p + p {
+    margin-top: 1.1rem;
+  }
   & @media (min-width: 576px) {
     max-width: 540px;
   }
@@ -22,12 +25,22 @@ const AboutContainer = styled.div`
   }
   & p {
     color: rgb(255, 255, 255);
-    font-size: 1.6rem;
+    font-size: 1.05rem;
+    line-height: 1.85;
     text-align: center;
+    max-width: 850px;
+    margin-right: auto;
+    margin-left: auto;
+    color: rgba(255, 255, 255, 0.78);
   }
-  & button {
-    width: 10.7rem;
-    height: 3.8rem;
+  & code {
+    color: #0fb;
+    font-family: inherit;
+    font-weight: 700;
+  }
+  & a {
+    min-width: 10.7rem;
+    min-height: 3.2rem;
     margin: auto;
     background: #0fb;
     box-shadow: 0 1.6rem 1.6rem rgba(51, 51, 51, 0.25);
@@ -44,8 +57,10 @@ const AboutContainer = styled.div`
     font-size: 1.2rem;
     line-height: 1.2rem;
     text-align: center;
+    border: 0;
+    padding: 0 1rem;
   }
-  & button:hover {
+  & a:hover {
     color: #303030;
     text-decoration: none;
   }

@@ -4,17 +4,18 @@ import styled from '@emotion/styled'
 import SectionHeader from './SectionHeader'
 
 const Section = styled('section')`
-  width: 98vw;
-  padding-right: 15px;
-  padding-left: 15px;
+  width: calc(100% - 32px);
+  max-width: 1170px;
   margin-right: auto;
   margin-left: auto;
+  margin-bottom: 7rem;
+  scroll-margin-top: 6rem;
   @media (max-width: 600px) {
-    margin-bottom: 10rem;
+    margin-bottom: 5rem;
   }
   .portfolio-header {
     color: white;
-    margin-bottom: 5.1rem;
+    margin-bottom: 3rem;
   }
 `
 
